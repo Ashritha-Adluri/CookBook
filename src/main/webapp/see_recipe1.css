@@ -1,0 +1,41 @@
+@charset "UTF-8";
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('images/recipe-pagex.jpeg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    height: 100vh;
+}
+
+.recipe-container {
+    width: 90%; 
+    max-width: 705px; 
+    padding: 40px; 
+    background-color: #f77b00;
+    border-radius: 20px;
+}
+
+.recipe-name h1 {
+    color: #000000;
+    text-align: center;
+    margin-top: 0; 
+    margin-bottom: 10px; 
+}
+
+.recipe-info {
+    margin-top: 50px; 
+}
+
+.recipe-info p {
+    margin: 25px 0; 
+}
+
+.recipe-info h2 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
